@@ -1,174 +1,104 @@
-# Attendance Management System (AMSApp)
+# Attendance Management System
 
-An Android application that simplifies attendance tracking for schools, colleges, and organizations. It replaces paper registers with a fast, accurate, and paperless digital system, with data stored securely in the cloud.
+## 📌 Project Overview
 
----
+The **Attendance Management System** is an Android-based application developed to simplify and manage attendance records digitally.
 
-## Table of Contents
+The project aims to reduce manual attendance work by providing a mobile-based platform for managing attendance information. It uses Firebase for backend services and Android development tools for building the application.
 
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Project Structure](#project-structure)
-- [Getting Started](#getting-started)
-- [Firebase Setup](#firebase-setup)
-- [Usage](#usage)
-- [Screenshots](#screenshots)
-- [Roadmap](#roadmap)
-- [Contributing](#contributing)
-- [License](#license)
-- [Contact](#contact)
+## ✨ Features
 
----
+- Android-based attendance management application.
+- Digital management of attendance records.
+- User-friendly mobile application interface.
+- Firebase integration for backend services.
+- Gradle-based Android project structure.
 
-## Features
+## 🛠️ Technologies Used
 
-**Admin**
-- Add, edit, and remove students/employees, classes, and subjects
-- Assign teachers or managers to classes
-- View and export attendance reports
+- **Android Studio** – Application development environment.
+- **Java / Kotlin** – Android application programming (depending on the source files).
+- **XML** – Android UI layouts (if used in the project).
+- **Firebase** – Backend and database services.
+- **Gradle** – Build automation and dependency management.
 
-**Teacher / Manager**
-- Mark attendance (Present / Absent / Late) in a few taps
-- Edit attendance for a given date
-- View daily, weekly, and monthly attendance summaries
+## 📂 Project Structure
 
-**Student / Employee**
-- View personal attendance history and percentage
-- Get notified about low attendance
-
-**General**
-- Secure login and role-based access
-- Real-time cloud sync
-- Clean, simple Material Design interface
-- Works on Android phones and tablets
-
-> Edit this list to match the features your app actually has.
-
----
-
-## Tech Stack
-
-| Layer | Technology |
-|-------|------------|
-| Platform | Android (Java / Kotlin) |
-| Build System | Gradle (Android Gradle Plugin 8.5.0) |
-| Backend | Firebase (Authentication, Firestore / Realtime Database) |
-| Services | Google Services plugin 4.4.1 |
-| Libraries | AndroidX, JitPack dependencies |
-| IDE | Android Studio |
-
----
-
-## Project Structure
-
-```
-AMSApp/
-├── app/                    # Main application module
-│   ├── src/main/java/      # Activities, adapters, models
-│   ├── src/main/res/       # Layouts, drawables, strings
-│   └── google-services.json  # Firebase config (not committed)
-├── build.gradle            # Top-level build file
-├── settings.gradle         # Project settings and repositories
-├── gradle.properties       # Gradle configuration
-├── gradlew / gradlew.bat   # Gradle wrapper scripts
+```text
+Attendance-Management-System/
+│
+├── app/
+│   └── src/
+│       └── main/
+│
+├── gradle/
+│   └── wrapper/
+│
+├── .gitignore
+├── build.gradle
+├── gradle.properties
+├── gradlew
+├── gradlew.bat
+├── settings.gradle
+│
 └── README.md
 ```
 
----
+## ⚙️ Installation and Setup
 
-## Getting Started
+### 1. Clone the Repository
 
-### Prerequisites
+```bash
+git clone https://github.com/Subhasish-Rout/Attendance-Management-Sysytem.git
+```
 
-- [Android Studio](https://developer.android.com/studio) (latest stable version)
-- JDK 17 or higher
-- An Android device or emulator (API level 24 or above recommended)
-- A Firebase account
+### 2. Open in Android Studio
 
-### Installation
+1. Open Android Studio.
+2. Select **Open Existing Project**.
+3. Choose the downloaded project folder.
+4. Wait for Gradle synchronization to complete.
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/<your-username>/AMSApp.git
-   cd AMSApp
-   ```
+### 3. Configure Firebase
 
-2. **Open in Android Studio**
-   Select **File > Open** and choose the project folder.
+If Firebase is enabled in the project:
 
-3. **Add your Firebase config** (see [Firebase Setup](#firebase-setup)).
+1. Open the Firebase Console.
+2. Create a Firebase project.
+3. Register the Android application using its package name.
+4. Download the `google-services.json` configuration file.
+5. Place it inside the `app/` directory.
+6. Enable the Firebase services required by the application.
 
-4. **Sync Gradle**
-   Android Studio will sync automatically. If not, click **File > Sync Project with Gradle Files**.
+**Note:** The Firebase configuration file is not included in this repository. Users must configure their own Firebase project.
 
-5. **Run the app**
-   Select a device or emulator and click **Run** (▶), or use:
-   ```bash
-   ./gradlew assembleDebug        # macOS / Linux
-   gradlew.bat assembleDebug      # Windows
-   ```
+### 4. Run the Application
 
-The debug APK will be generated at `app/build/outputs/apk/debug/`.
+1. Connect an Android device or start an emulator.
+2. Enable USB debugging if using a physical device.
+3. Click the **Run ▶** button in Android Studio.
+4. Wait for the application to install and launch.
 
----
+## 🔐 Security
 
-## Firebase Setup
+- Firebase configuration files and private credentials should not be uploaded publicly.
+- Users should configure their own Firebase project.
+- Avoid sharing API keys or sensitive authentication information.
 
-1. Go to the [Firebase Console](https://console.firebase.google.com/) and create a new project.
-2. Add an Android app using the package name from `app/build.gradle` (`applicationId`).
-3. Download `google-services.json` and place it inside the `app/` directory.
-4. Enable the services you use:
-   - **Authentication** (Email/Password)
-   - **Cloud Firestore** or **Realtime Database**
-5. Set suitable security rules for your database before going to production.
+## 🚀 Future Improvements
 
-> `google-services.json` and `local.properties` contain private data and are excluded via `.gitignore`. Never commit them.
+- Improve the user interface and user experience.
+- Add detailed attendance reports.
+- Introduce attendance percentage calculation.
+- Improve database management.
+- Add additional attendance management features.
 
----
+## 👨‍💻 Author
 
-## Usage
+**Subhasish Rout**
 
-1. **Sign up / Log in** with your role (Admin, Teacher, or Student).
-2. **Admin:** create classes and add students or employees.
-3. **Teacher:** open a class, choose the date, and mark attendance.
-4. **Student:** open the dashboard to see attendance records and percentage.
-5. **Reports:** view or export summaries from the reports section.
+GitHub: [Subhasish-Rout](https://github.com/Subhasish-Rout)
 
 ---
 
-
-## Roadmap
-
-- [ ] QR code / barcode attendance
-- [ ] Biometric or face recognition check-in
-- [ ] Geofenced attendance
-- [ ] PDF / Excel report export
-- [ ] Push notifications for absentees
-- [ ] Dark mode
-- [ ] Web admin dashboard
-
----
-
-## Contributing
-
-Contributions are welcome.
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "Add your feature"`
-4. Push to the branch: `git push origin feature/your-feature`
-5. Open a Pull Request
-
----
-
-## License
-
-This project is licensed under the [MIT License](LICENSE). Replace this section if you use a different license.
-
----
-
-## Contact
-
-**Your Name**
-Email: routsubhasish5462@gmail.com
-GitHub: https://github.com/Subhasish-Rout
+⭐ If you find this project interesting, feel free to explore the repository
